@@ -1,0 +1,5 @@
+Tab
+there
+Line with $ sign
+^Start
+Ending
